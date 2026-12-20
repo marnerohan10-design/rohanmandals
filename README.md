@@ -31,7 +31,7 @@ A responsive React + Vite storefront and Express admin API for a small mandala a
 
 ### Initial admin login
 - Username: `marnerohan10@gmail.com`
-- Password: `Mandala@123`
+- Password: `Rohan@6728`
 
 **Change the initial password immediately** in Admin → Settings. The password is stored as a bcrypt hash.
 
